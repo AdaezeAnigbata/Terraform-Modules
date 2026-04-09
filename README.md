@@ -16,4 +16,4 @@ The infrastructure uses the official `terraform-aws-modules/vpc/aws` module to c
 
 ## Evidence of Success
 
-![Terraform Apply Success](./image-b.png)
+![Terraform Apply Success](./image-b .png)
