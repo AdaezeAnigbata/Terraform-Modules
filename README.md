@@ -17,3 +17,4 @@ The infrastructure uses the official `terraform-aws-modules/vpc/aws` module to c
 ## Evidence of Success
 
 ![Terraform Apply Success](./image-b .png)
+![VPC Dashboard] (./vpc-dashboard.png)
